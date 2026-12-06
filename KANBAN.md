@@ -6,7 +6,7 @@ This Markdown file is the primary board. GitHub issues are optional detailed tas
 |---|---|---|---|---|---|
 | #4 Multi-bar arrangement | #3 Licensed libraries | | #1 Validate v0.2 and v0.2.1 | | |
 | #5 MIDI/WAV export | #9 Automated tests | | #2 Guided lessons | | |
-| #6 Career progression | | | | | |
+| #6 Career progression | | | Discovery Studio v0.3 — learning transfer | | |
 | #7 Sampling/mixing | | | | | |
 | #8 Genre campaigns | | | | | |
 
@@ -28,7 +28,7 @@ This Markdown file is the primary board. GitHub issues are optional detailed tas
 - Added exact missing/extra chord note feedback, C6 explanation, red extra-note outlines, guide legend and musical purpose for all ten lessons.
 - Acceptance: contract 8 with C E G A must identify A4; guide on/off must toggle red outline; removing A4 must satisfy goal. Repeat for contract 9. Browser verification pending.
 
-## P0 — Learning transfer redesign (Ready; highest priority)
+## P0 — Learning transfer redesign (Testing; highest priority)
 Playtest: player completed all ten contracts but was unsure whether they learned anything. Completion is not evidence of mastery.
 - Separate guided demonstrations from independent challenges; loading an example must not award mastery.
 - Add audible A/B experiments with one musical variable changed at a time.
@@ -45,3 +45,10 @@ Playtest: player completed all ten contracts but was unsure whether they learned
 - Tonality: relative major/minor incorrectly believed to use different notes.
 - Timing: quarter-note duration at 120 BPM correct.
 - P0 redesign acceptance: audible controlled A/B comparisons, guided discovery, independent transfer exercises on unfamiliar roots and rhythms, tonal resolution examples, explanatory feedback, and separate mastery from mission completion. Include pre/post and delayed practical tests; do not equate quiz scores with composition ability.
+
+## v0.3 Discovery Studio (Testing)
+- Separate discovery.html campaign, linked from original DAW. Existing saves untouched; separate mastery data.
+- Five skills: rhythm, pitch, triads, tonal center, ear training. Predict, compare two audio settings, solve independent tasks, explanatory feedback.
+- Three distinct correct variants qualify a skill for a review after 24 hours; subsequent successful due review schedules seven days. This is a heuristic, not proof of mastery.
+- 267 grading/review assertions executed in JS; 33 mock-DOM navigation and submission checks passed; script syntax parsed. Reproduce logic tests with `node tests/lab-core.test.mjs`.
+- Still pending: real desktop/mobile browser audio, touch ergonomics, deployment check, measured learning transfer and open-ended creative contracts. Keep in Testing until verified.
