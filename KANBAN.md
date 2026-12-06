@@ -37,3 +37,11 @@ Playtest: player completed all ten contracts but was unsure whether they learned
 - Introduce open-ended creative contracts with multiple valid solutions.
 - Acceptance: a beginner can explain and independently apply rhythm subdivisions, major/minor triads and tonal center in a new context without guides. Measure with playtests, not XP alone.
 - Prioritize this redesign before expanding campaign content or career simulation.
+
+## Learning assessment — first campaign playtest
+- Campaign: 10/10 completed; post-campaign quiz: 1/5 correct. Single participant, no pretest; not a measured learning gain.
+- Rhythm: subdivision versus tempo not demonstrated.
+- Harmony: D minor mistaken for D major; major-to-minor transformation not demonstrated.
+- Tonality: relative major/minor incorrectly believed to use different notes.
+- Timing: quarter-note duration at 120 BPM correct.
+- P0 redesign acceptance: audible controlled A/B comparisons, guided discovery, independent transfer exercises on unfamiliar roots and rhythms, tonal resolution examples, explanatory feedback, and separate mastery from mission completion. Include pre/post and delayed practical tests; do not equate quiz scores with composition ability.
