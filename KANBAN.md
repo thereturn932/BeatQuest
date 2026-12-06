@@ -27,3 +27,13 @@ This Markdown file is the primary board. GitHub issues are optional detailed tas
 - User reported chord rejection with C E G A and apparently ineffective guide.
 - Added exact missing/extra chord note feedback, C6 explanation, red extra-note outlines, guide legend and musical purpose for all ten lessons.
 - Acceptance: contract 8 with C E G A must identify A4; guide on/off must toggle red outline; removing A4 must satisfy goal. Repeat for contract 9. Browser verification pending.
+
+## P0 — Learning transfer redesign (Ready; highest priority)
+Playtest: player completed all ten contracts but was unsure whether they learned anything. Completion is not evidence of mastery.
+- Separate guided demonstrations from independent challenges; loading an example must not award mastery.
+- Add audible A/B experiments with one musical variable changed at a time.
+- Teach concepts through practical musical problems, then test transfer to unfamiliar patterns, roots and tempos.
+- Add ear-training and delayed review; provide explanatory feedback rather than only pass/fail.
+- Introduce open-ended creative contracts with multiple valid solutions.
+- Acceptance: a beginner can explain and independently apply rhythm subdivisions, major/minor triads and tonal center in a new context without guides. Measure with playtests, not XP alone.
+- Prioritize this redesign before expanding campaign content or career simulation.
