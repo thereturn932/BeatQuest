@@ -1,18 +1,24 @@
 # BeatQuest Kanban
 
-GitHub issues are the task records. Update this board when work changes status. Native GitHub Projects can replace this file once configured.
+This Markdown file is the primary board. GitHub issues are optional detailed task records.
 
-| Backlog | Ready | In Progress | Testing | Done (implementation) | Blocked |
+| Backlog | Ready | In Progress | Testing | Done (verified) | Blocked |
 |---|---|---|---|---|---|
-| #4 Multi-bar arrangement | #2 Guided lessons | | #1 Validate v0.2 | v0.1 Rhythm prototype | |
-| #5 MIDI/WAV export | #3 Licensed libraries | | | v0.2 Melody/harmony implementation | |
-| #6 Career progression | #9 Automated tests | | | | |
+| #4 Multi-bar arrangement | #3 Licensed libraries | | #1 Validate v0.2 and v0.2.1 | | |
+| #5 MIDI/WAV export | #9 Automated tests | | #2 Guided lessons | | |
+| #6 Career progression | | | | | |
 | #7 Sampling/mixing | | | | | |
 | #8 Genre campaigns | | | | | |
 
+## Latest implementation: v0.2.1
+- Melody guide highlights example notes and out-of-scale notes.
+- Load example button populates a valid starting pattern for each contract.
+- Piano roll beat labels and accidental shading.
+- Four oscillator timbres and melody volume, persisted locally.
+- Browser verification pending; check all ten example patterns and mobile layout.
+
 ## Workflow
-- P0: critical learning or usability issues; P1: core functionality; P2: expansion.
-- Limit work in progress to two tasks.
-- Move tasks to Testing after implementation and to Done only after acceptance tests pass. Historical implementation milestones above remain subject to #1 validation.
-- Link commits to issues and record test evidence before closing.
-- Verify commercial redistribution rights for dependencies and assets; maintain third-party notices.
+- P0: critical learning/usability; P1: core; P2: expansion.
+- Maximum two active implementation tasks.
+- Done requires acceptance evidence. No browser tests have been run by the developer agent yet.
+- Verify commercial redistribution rights and maintain third-party notices.
