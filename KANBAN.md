@@ -22,3 +22,8 @@ This Markdown file is the primary board. GitHub issues are optional detailed tas
 - Maximum two active implementation tasks.
 - Done requires acceptance evidence. No browser tests have been run by the developer agent yet.
 - Verify commercial redistribution rights and maintain third-party notices.
+
+## v0.2.2 playtest fixes (Testing)
+- User reported chord rejection with C E G A and apparently ineffective guide.
+- Added exact missing/extra chord note feedback, C6 explanation, red extra-note outlines, guide legend and musical purpose for all ten lessons.
+- Acceptance: contract 8 with C E G A must identify A4; guide on/off must toggle red outline; removing A4 must satisfy goal. Repeat for contract 9. Browser verification pending.
